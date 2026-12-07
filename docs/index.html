@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AgentSkills Audit Guard — SKILL.md &amp; Script Security Scanner</title>
+  <meta name="description" content="Audit skills.sh, Claude Code, and Cursor/Grok Build SKILL.md files and scripts for prompt injections, pipe-to-shell commands, credential exfiltration, and context bloat locally." />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <div class="badge-row">
+        <span class="badge">skills.sh Native (3 Skills)</span>
+        <span class="badge badge-green">Zero Dependencies (MIT)</span>
+        <span class="badge">10 Deterministic Security Rules</span>
+      </div>
+      <h1>AgentSkills Audit Guard</h1>
+      <p class="subtitle">
+        Inspect third-party <code>SKILL.md</code> files and bundled scripts before running <code>npx skills add</code>. Detect hidden prompt injections, zero-width Unicode obfuscation, <code>curl | sh</code>, base64 execution, and credential exfiltration 100% locally.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://github.com/OnTechnologyCo/agent-skills-guard/releases/latest" target="_blank" rel="noopener">Download v1.0.0 (.zip)</a>
+        <a class="btn btn-secondary" href="https://github.com/OnTechnologyCo/agent-skills-guard" target="_blank" rel="noopener">View Source &amp; 3 Skills</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <div class="panel-grid">
+        <div>
+          <label class="label" for="skillInput">Paste SKILL.md (and optional script snippet)</label>
+          <textarea id="skillInput" rows="14" spellcheck="false"></textarea>
+          <div class="controls">
+            <button id="auditBtn" class="btn btn-primary" type="button">Run Local Security Audit</button>
+            <button id="riskyBtn" class="btn btn-secondary" type="button">Load Malicious Sample</button>
+            <button id="cleanBtn" class="btn btn-secondary" type="button">Load Clean SKILL.md</button>
+          </div>
+        </div>
+        <div>
+          <div class="label">Live Local Trust Score (Zero Network Calls)</div>
+          <div id="scoreBanner" class="score-banner">Ready</div>
+          <ul id="findingsList" class="findings"></ul>
+          <pre id="rawOutput" class="code-box"></pre>
+        </div>
+      </div>
+    </section>
+
+    <section class="grid-3">
+      <article class="card">
+        <h3>1-Command Install</h3>
+        <p>Run <code>npx skills add OnTechnologyCo/agent-skills-guard</code> to equip Claude Code, Cursor/Grok Build, and Gemini CLI with all 3 guardrail skills.</p>
+      </article>
+      <article class="card">
+        <h3>3 Bundled Skills</h3>
+        <p>Includes <strong>skill-audit-guard</strong>, <strong>ai-compliance-gate</strong> (EU/KR AI Act), and <strong>agent-finops-guard</strong> (O(N&sup2;) token control).</p>
+      </article>
+      <article class="card">
+        <h3>More OnTechnologyCo Security Tools</h3>
+        <ul class="links-list">
+          <li><a href="https://ontechnologyco.github.io/mcp-shield-guard/" target="_blank" rel="noopener">MCP Shield &amp; Budget Guard</a></li>
+          <li><a href="https://ontechnologyco.github.io/comfyui-workflow-guard/" target="_blank" rel="noopener">ComfyUI Workflow Guard</a></li>
+          <li><a href="https://ontechnologyco.github.io/ai-act-compliance-gate/" target="_blank" rel="noopener">AI-Act Compliance Gate</a></li>
+        </ul>
+      </article>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <span>&copy; 2026 OnTechnologyCo &middot; AgentSkills Audit Guard</span>
+    </div>
+  </footer>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
